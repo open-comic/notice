@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29 18:04:52",
+  "updated_at": "2026-11-29 18:10:22",
   "notices": [
     {
       "id": "notice-20261129-001",
@@ -13,7 +13,7 @@
       "id": "notice-20261110-pinned-001",
       "level": "pinned",
       "title": "使用与分享须知",
-      "content": "Kira 是一个免费开源软件，请勿售卖或以其他任何形式利用本软件牟利。\n\n为了让 Kira 活得更久，请勿在抖音、B站等公共平台宣传！！！\n\n\n\n源代码：https://github.com/caolib/kira\n软件发布地址：https://kira.caolib.qzz.io",
+      "content": "Kira 是一个免费开源软件，请勿售卖或以其他任何形式利用本软件牟利。\n\n为了让 Kira 活得更久，请勿在抖音、B站等公共平台宣传！！！\n\n源代码：https://github.com/caolib/kira\n软件发布地址：https://kira.caolib.qzz.io",
       "published_at": "2026-11-10 11:11:49"
     },
     {
