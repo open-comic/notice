@@ -1,12 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-10 11:11:49",
+  "updated_at": "2026-11-29 18:04:52",
   "notices": [
+    {
+      "id": "notice-20261129-001",
+      "level": "normal",
+      "title": "各种无法加载的问题",
+      "content": "最近看到不少人说图片、章节、评论等各种加载不了的问题，最可能的原因就是网络问题，因为漫画官方服务器在国外，所以国内网络访问不稳定，甚至根本无法连接，解决办法就是切换网络环境，一般来说使用流量会比 wifi 好一点",
+      "published_at": "2026-11-29 17:53:01"
+    },
     {
       "id": "notice-20261110-pinned-001",
       "level": "pinned",
       "title": "使用与分享须知",
-      "content": "你可以将 Kira 分享你的好朋友，但请勿在抖音、B站等公共平台大肆宣传，不要搞得大家都没得用\n\nKira 是一款免费开源软件，请勿售卖本软件，或以其他任何形式利用本软件牟利。\n\n源代码：https://github.com/caolib/kira\n软件官网：https://kira.caolib.qzz.io",
+      "content": "Kira 是一个免费开源软件，请勿售卖或以其他任何形式利用本软件牟利。\n\n为了让 Kira 活得更久，请勿在抖音、B站等公共平台宣传！！！\n\n\n\n源代码：https://github.com/caolib/kira\n软件发布地址：https://kira.caolib.qzz.io",
       "published_at": "2026-11-10 11:11:49"
     },
     {
