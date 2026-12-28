@@ -12,7 +12,7 @@ https://cdn.caolib.qzz.io/kira/copy-settings.json
 ## 文件列表
 
 - `notices.json`：线上通知数据，App 会读取这个文件。
-- `copy-settings.json`：线上高级设置配置（目前只有 COPY `version_code`）。
+- `copy-settings.json`：线上高级设置配置（COPY `version_code` 与 `version_name`）。
 - `FORMAT.md`：通知 JSON 的字段说明和行为规则。
 - `notices.schema.json` / `copy-settings.schema.json`：JSON Schema，可用于编辑器校验。
 - `example.notices.json`：示例文件，不要直接当线上文件发布。
@@ -41,12 +41,14 @@ https://cdn.caolib.qzz.io/kira/copy-settings.json
 ```json
 {
   "schema_version": 1,
-  "updated_at": "2026-11-13 15:17:53",
-  "version_code": "85"
+  "updated_at": "2026-12-28 20:49:35",
+  "version_code": "86",
+  "version_name": "3.1.2"
 }
 ```
 
 - `version_code` 必须是纯数字字符串，App 会写入高级设置的 `versionCode`。
+- `version_name` 是 COPY 请求使用的版本号（versionName，如 `3.1.2`），对应请求头 `version`。
 - 字段缺失或非法时 App 保留本地旧值，不会报错弹窗。
 - 每日自动更新与高级设置里的「填充」按钮都读取这个文件；请求带时间戳与 no-cache 头。
 - 发布前把 `updated_at` 改成实际修改时间。
